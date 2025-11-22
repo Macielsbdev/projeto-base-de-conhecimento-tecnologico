@@ -1,0 +1,219 @@
+[
+  {
+    "name": "JavaScript",
+    "descricao": "O JS é a linguagem da web.",
+    "ano": 1995,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+  },
+  {
+    "name": "Python",
+    "descricao": "O python é a linguagem da ciência de dados e IA.",
+    "ano": 1991,
+    "link": "https://docs.python.org/3/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+  },
+  {
+    "name": "Java",
+    "descricao": "Java é uma linguagem de programação orientada a objetos...",
+    "ano": 1995,
+    "link": "https://www.java.com/pt-BR/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+  },
+  {
+    "name": "C#",
+    "descricao": "C# (C Sharp) é uma linguagem moderna...",
+    "ano": 2000,
+    "link": "https://docs.microsoft.com/pt-br/dotnet/csharp/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"
+  },
+  {
+    "name": "PHP",
+    "descricao": "PHP é uma linguagem de script do lado do servidor...",
+    "ano": 1995,
+    "link": "https://www.php.net/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"
+  },
+  {
+    "name": "Ruby",
+    "descricao": "Ruby é uma linguagem de programação dinâmica, conhecida por sua simplicidade e produtividade.",
+    "ano": 1995,
+    "link": "https://www.ruby-lang.org/pt/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg"
+  },
+  {
+    "name": "Go",
+    "descricao": "Go (ou Golang) é uma linguagem de programação compilada criada pelo Google.",
+    "ano": 2009,
+    "link": "https://golang.org/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg"
+  },
+  {
+    "name": "Swift",
+    "descricao": "Swift é uma linguagem de programação poderosa e intuitiva criada pela Apple para iOS, Mac, Apple TV e Apple Watch.",
+    "ano": 2014,
+    "link": "https://developer.apple.com/swift/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg"
+  },
+  {
+    "name": "TypeScript",
+    "descricao": "TypeScript é um superconjunto de JavaScript que adiciona tipagem estática opcional à linguagem.",
+    "ano": 2012,
+    "link": "https://www.typescriptlang.org/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+  },
+  {
+    "name": "Rust",
+    "descricao": "Linguagem de programação focada em segurança de memória, velocidade e paralelismo, popular para sistemas e WebAssembly.",
+    "ano": 2010,
+    "link": "https://www.rust-lang.org/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg"
+  },
+  {
+    "name": "Kotlin",
+    "descricao": "Linguagem de programação moderna, estaticamente tipada, que roda na JVM (Java Virtual Machine), amplamente adotada no desenvolvimento Android.",
+    "ano": 2011,
+    "link": "https://kotlinlang.org/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg"
+  },
+  {
+    "name": "React",
+    "descricao": "Biblioteca JavaScript declarativa e eficiente para construir interfaces de usuário, mantida pelo Facebook (Meta).",
+    "ano": 2013,
+    "link": "https://react.dev/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+  },
+  {
+    "name": "Angular",
+    "descricao": "Framework de desenvolvimento web baseado em TypeScript, mantido pelo Google, ideal para aplicações de página única (SPA) robustas.",
+    "ano": 2016,
+    "link": "https://angular.io/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg"
+  },
+  {
+    "name": "Vue.js",
+    "descricao": "Framework progressivo para a construção de interfaces de usuário, conhecido por sua simplicidade e curva de aprendizado suave.",
+    "ano": 2014,
+    "link": "https://vuejs.org/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg"
+  },
+  {
+    "name": "Node.js",
+    "descricao": "Ambiente de execução JavaScript open-source e cross-platform para construir aplicações backend escaláveis e de rede.",
+    "ano": 2009,
+    "link": "https://nodejs.org/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+  },
+  {
+    "name": "MongoDB",
+    "descricao": "Banco de dados NoSQL baseado em documentos, conhecido por sua flexibilidade e escalabilidade horizontal.",
+    "ano": 2009,
+    "link": "https://www.mongodb.com/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
+  },
+  {
+    "name": "PostgreSQL",
+    "descricao": "Poderoso sistema de gerenciamento de banco de dados relacional (RDBMS) de código aberto, focado em extensibilidade e conformidade com padrões.",
+    "ano": 1996,
+    "link": "https://www.postgresql.org/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+  },
+  {
+    "name": "Docker",
+    "descricao": "Plataforma de código aberto que permite empacotar, distribuir e executar aplicações em ambientes isolados chamados containers.",
+    "ano": 2013,
+    "link": "https://www.docker.com/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
+  },
+  {
+    "name": "Kubernetes",
+    "descricao": "Sistema open-source para automatizar a implantação, escalonamento e gerenciamento de aplicações em containers (orquestração).",
+    "ano": 2014,
+    "link": "https://kubernetes.io/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg"
+  },
+  {
+    "name": "Terraform",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite definir recursos de infraestrutura em nuvem e on-premise usando arquivos de configuração declarativos.",
+    "ano": 2014,
+    "link": "https://www.terraform.io/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg"
+  },
+  {
+    "name": "AWS Lambda",
+    "descricao": "Serviço de computação serverless da Amazon Web Services (AWS) que executa código em resposta a eventos sem provisionar ou gerenciar servidores.",
+    "ano": 2014,
+    "link": "https://aws.amazon.com/lambda/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
+  },
+  {
+    "name": "Azure",
+    "descricao": "Plataforma de computação em nuvem da Microsoft, oferecendo serviços IaaS, PaaS e SaaS para desenvolvimento e hospedagem de aplicações.",
+    "ano": 2010,
+    "link": "https://azure.microsoft.com/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg"
+  },
+  {
+    "name": "Google Cloud",
+    "descricao": "Conjunto de serviços de computação em nuvem oferecidos pelo Google, utilizando a mesma infraestrutura que o Google usa internamente.",
+    "ano": 2008,
+    "link": "https://cloud.google.com/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg"
+  },
+  {
+    "name": "Apache Kafka",
+    "descricao": "Plataforma de streaming de eventos distribuída e de código aberto, usada para construir pipelines de dados em tempo real e aplicações de streaming.",
+    "ano": 2011,
+    "link": "https://kafka.apache.org/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg"
+  },
+  {
+    "name": "Redis",
+    "descricao": "Estrutura de dados em memória de código aberto, usada como cache, banco de dados e message broker.",
+    "ano": 2009,
+    "link": "https://redis.io/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg"
+  },
+  {
+    "name": "GraphQL",
+    "descricao": "Linguagem de consulta para APIs desenvolvida pelo Facebook, que permite aos clientes solicitar exatamente os dados de que precisam.",
+    "ano": 2015,
+    "link": "https://graphql.org/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg"
+  },
+  {
+    "name": "Svelte",
+    "descricao": "Framework/compilador que move o trabalho reativo do navegador para a etapa de compilação, resultando em código menor e mais rápido.",
+    "ano": 2016,
+    "link": "https://svelte.dev/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/svelte/svelte-original.svg"
+  },
+  {
+    "name": "Next.js",
+    "descricao": "Framework React de código aberto que habilita funcionalidades como renderização do lado do servidor (SSR) e geração de sites estáticos (SSG).",
+    "ano": 2016,
+    "link": "https://nextjs.org/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"
+  },
+  {
+    "name": "Django",
+    "descricao": "Framework web de alto nível que incentiva o desenvolvimento rápido e um design limpo e pragmático (DRY).",
+    "ano": 2005,
+    "link": "https://www.djangoproject.com/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg"
+  },
+  {
+    "name": "Spring Boot",
+    "descricao": "Extensão do framework Spring que simplifica a criação de aplicações Spring autônomas e prontas para produção, com configuração mínima.",
+    "ano": 2014,
+    "link": "https://spring.io/projects/spring-boot",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg"
+  },
+  {
+    "name": "Figma",
+    "descricao": "Ferramenta de design de interface e prototipagem colaborativa baseada em navegador, essencial para o fluxo de trabalho UX/UI moderno.",
+    "ano": 2016,
+    "link": "https://www.figma.com/",
+    "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"
+  }
+]
